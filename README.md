@@ -2,8 +2,7 @@
 
 > A full-stack conversational AI application built with Next.js, TypeScript, Google Gemini, MongoDB Atlas, and custom JWT-based authentication.
 
-**Live demo:** `ADD_YOUR_VERCEL_URL_HERE`  
-**GitHub repository:** `ADD_YOUR_GITHUB_REPOSITORY_URL_HERE`
+**Live demo:** `https://nova-ai-jayasree13.vercel.app`  
 
 NOVA AI is a portfolio project demonstrating how a modern web application can combine an interactive chat interface, server-side AI integration, persistent conversation storage, and authenticated, user-specific access.
 
